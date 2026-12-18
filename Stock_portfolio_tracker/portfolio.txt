@@ -1,0 +1,4 @@
+Stock      Qty   Price     Value
+AAPL        10     180      1800
+TSLA        12     250      3000
+Total investment: $4,800
